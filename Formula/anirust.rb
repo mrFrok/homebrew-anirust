@@ -1,8 +1,8 @@
 class Anirust < Formula
   desc "Desktop client for Anixart with an mpv player"
   homepage "https://github.com/mrFrok/AniRust"
-  url "https://github.com/mrFrok/AniRust/archive/refs/tags/v1.1.7.tar.gz"
-  sha256 "96c7d9dbfa35a1fc5908ac7d172678a4734f67311c64d731736966b05c9f8934"
+  url "https://github.com/mrFrok/AniRust/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "3e126042da084906536518859f845abb396de6d45bd8406f0f0d62ee8aef09ae"
   license "GPL-3.0-or-later"
 
   depends_on :linux
