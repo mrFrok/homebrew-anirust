@@ -1,6 +1,6 @@
 cask "anirust" do
-  version "1.2.2"
-  sha256 "3822db7038f782cb58c13095403e9eafd4a1d897304234211d6a30326a3ffc4c"
+  version "1.2.3"
+  sha256 "078fe382925aaa30a445ffb799ff5208e8f864e47937eb21f66922d93d2b5c4a"
 
   url "https://github.com/mrFrok/AniRust/releases/download/v#{version}/anirust-#{version}-macos-arm64.dmg"
   name "AniRust"
